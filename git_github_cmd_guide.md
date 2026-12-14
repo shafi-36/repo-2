@@ -105,3 +105,21 @@ git push
 | `git log --oneline` | Displays a compact history of all saved commits. |
 | `git remote -v` | Displays the GitHub URL currently linked to your folder. |
 | `git remote remove origin` | Removes an incorrect remote link so you can add the right one. |
+`pull request is used to update the local folder about the deletion of any file in the github website itself...`
+## to rename and delete u can access  through the website and u can deletion and rename can  can be performed from cmd as given below
+## DELETION OF A FILE
+>to delete the file through cmd...
+##
+`1. git rm filename.txt`
+##
+`2. git commit -m "Delete filename.txt"`
+##
+`3. git push \\ DON'T FORGET TO PUSH WHEN ANY CHANGES DONE...`
+## RENAMING a REPO or a FILE
+> through cmd...
+##
+`1. git mv old-name.txt new-name.txt`
+##
+`2. git commit -m "renamed..."`
+##
+`3. git push`
